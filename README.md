@@ -11,6 +11,10 @@ Bug fixes, new effects, smoother animations and performance improvements.
 - 🌈 10-Bit HEVC Playback – Enjoy stunning colours and quality.
 - ⚡ Hardware Acceleration – Smooth 1080p and 4K playback.
 - 👻 Ghost Video Converter – Converts video duration display to `00:00`, allowing you to bypass long-video upload duration limits on Instagram and Snapchat stories.
+- 💬 Advanced Subtitle Controls:
+  - Load subtitles directly from external files.
+  - Freely resize and move subtitles anywhere on the screen in any direction by simply long-pressing on the subtitle.
+  - Jump directly to the next or previous subtitle dialogue for effortless scene navigation.
 - 📱 Background Video Playback – Keep videos playing while using other apps.
 - 🏝️ Hyper Island Support – Convenient playback controls and media information.
 - 🔄 Advanced Playback Controls – Everything you need for a seamless viewing experience.
