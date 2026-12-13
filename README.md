@@ -55,4 +55,4 @@ For feedback, collaboration, or suggestions, feel free to get in touch!
 ## ⬇️ Download Latest App
 
 - [▶️ Get it on Google Play](https://play.google.com/store/apps/details?id=app.open.player)
-- [📥 Instant Download APK](https://drive.google.com/file/d/1wXi7yfLq-b_5BGbfQQkPnK1uxR_sZGt2/view?usp=sharing)
+- [📥 Instant Download APK](https://drive.google.com/file/d/13mQfCeZaOAplWBr2TKWDtdjG4pIPCtbr/view?usp=sharing)
