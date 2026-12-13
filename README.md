@@ -1,4 +1,4 @@
-# 📱 Video Player
+# 📱 SF Player (Secure Frame)
 **One App. Unlimited Entertainment.**
 
 Experience a powerful all-in-one video and music player powered by the VLC Engine. Enjoy smooth playback, advanced audio controls, unique video tools, and a clean modern UI/UX — everything you need in one app, completely offline.
@@ -6,7 +6,7 @@ Experience a powerful all-in-one video and music player powered by the VLC Engin
 🔥 **New Version Available!**
 Bug fixes, new effects, smoother animations and performance improvements.
 
-## ✨ Video Player Features
+## ✨ Player Features
 - 🎥 All-Format Support – MKV, MP4, AVI, MOV, HEVC (10-bit), H.265, H.264 and more.
 - 🌈 10-Bit HEVC Playback – Enjoy stunning colours and quality.
 - ⚡ Hardware Acceleration – Smooth 1080p and 4K playback.
