@@ -44,7 +44,7 @@ Bug fixes, new effects, smoother animations and performance improvements.
 - **Platform:** Android
 
 ## 📦 App Information
-**Size:** Approximately 200 MB (Includes native VLC libraries).
+**Size:** Approximately 50+ MB on Google Play Store approx 21+ MB (Includes native VLC libraries).
 
 ## 🌐 Connect & Feedback
 For feedback, collaboration, or suggestions, feel free to get in touch!
